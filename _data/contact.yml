@@ -13,23 +13,23 @@
 #  are the English version. Empty _en fields fall back to Spanish.
 # ─────────────────────────────────────────────────────────────
 
-first_name: "Miguel"
-last_name: "Jara Maldonado"
+first_name: "Paola Lucia"
+last_name: "Parra"
 company: "abat NA"
 
-title: "Head of AI"
-title_en: "Head of AI"
+title: "Principal Process Consultant / Account Manager"
+title_en: "Principal Process Consultant / Account Manager"
 
-bio: "Responsable de la adopción y el desarrollo de la IA en abat México."
-bio_en: "Responsible for AI adoption and development at abat Mexico."
+bio: "Specialist in logistics, business process optimization and digital transformation, combining strategic account management with the integration of innovative technologies."
+bio_en: "Specialist in logistics, business process optimization and digital transformation, combining strategic account management with the integration of innovative technologies."
 
-phone: "+52 22 24 47 64 57"      # with international prefix
+phone: "+52 22 23 35 09 00"      # with international prefix
 whatsapp: ""                     # same number or another one; "" to hide
-email: "xmij@abatgroup.de"
+email: "xpap@abatgroup.de"
 
-website: "https://sites.google.com/view/miguel-jara-maldonado/home"
-linkedin: "https://www.linkedin.com/in/miguel-jara-maldonado-9139a5ab"
-instagram: "@MiguelJaraMaldonado"   # optional: "@user", "user" or the profile link; "" to hide
+website: ""
+linkedin: "www.linkedin.com/in/paola-lucia-karime-parra-herrera-ba1733ba"
+instagram: ""   # optional: "@user", "user" or the profile link; "" to hide
 github: ""                          # e.g. "https://github.com/your-user"
 
 city: "Puebla"
